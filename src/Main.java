@@ -7,5 +7,6 @@ public class Main {
         String name = scanner.nextLine();
         System.out.println("Dzien dobry " + name);
         System.out.println("Dzisiaj jest 17 wrzesnia");
+        System.out.println("Olaf");
     }
 }
