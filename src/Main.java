@@ -10,5 +10,6 @@ public class Main {
         System.out.println("Podaj wiek");
         int age = scanner.nextInt();
         System.out.println(name + " ma " + age + " lat");
+        System.out.println("Dodano klase test");
     }
 }
